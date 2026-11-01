@@ -53,4 +53,7 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
     implementation("androidx.compose.material:material-icons-extended")
+
+    // Dependency ViewModel Compose yang baru ditambahkan:
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
 }
